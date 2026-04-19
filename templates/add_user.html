@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agregar usuario</title>
+</head>
+<body>
+    <h1>Agregar usuario</h1>
+    <form method="post" action="{{url_for('add_user') }}">
+        <label>Nombre: <input type="text" name="nombre" required></label>
+        <br><br>
+        <label>Correo: <input type="text" name="correo" required> </label> 
+        <br><br>
+        <label>Puesto: <input type="text" name="puesto" required> </label>
+         <br><br>
+         <button type="submit"> Agregar </button>
+    </form>
+    <p><a href="{{url_for('index')}}"> Volver</a></p>
+</body>
+</html>

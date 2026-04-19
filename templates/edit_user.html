@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar usuario</title>
+</head>
+<body>
+    <h1>Editar usuario</h1>
+    <form method="post">
+        <label>Nombre: <input type="text" name="nombre" value="{{user.nombre}}" required></label>
+        <br><br>
+        <label>Correo: <input type="email" name="correo" value="{{user.correo}}" required> </label>
+        <br><br>
+        <label>Puesto: <input type="text" name="puesto" value="{{user.puesto}}" required> </label>
+        <br><br>
+        <button type="submit"> Actualizar </button>
+    </form>
+    <p><a href="{{url_for('index')}}"></a></p>
+</body>
+</html>

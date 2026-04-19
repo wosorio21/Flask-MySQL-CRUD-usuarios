@@ -1,0 +1,12 @@
+# Entorno virtual
+venv/
+ENV/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Base de datos o configuraciones locales
+.env
+*.sql
